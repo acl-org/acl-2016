@@ -1,0 +1,170 @@
+
+@media screen and (max-width: 600px) {
+    #master #header #nav_top {
+        display:none;
+    }
+#master #header #nav_top ul li {
+    display: block;
+    float: none;
+    height: 30px;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+}
+#master #header #nav_top ul li:first-child {
+    display: block;
+    float: none;
+    height: 30px;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+}
+#master #header #nav_top ul li {
+    display: block;
+    float: none;
+    height: 30px;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+}
+#master #wrapper #nav_left {
+    color: #951b62;
+    float: none;
+    padding-right: 3%;
+    width: 97%;
+}
+#master #wrapper #content {
+    color: #1a171b;
+    float: none;
+    font-size: 10pt;
+    width: 100%;
+}
+#nav_left {
+    min-height: 40px;
+    position: relative;
+}
+#nav_left ul {
+}
+#nav_left li {
+    margin: 0;
+    text-align:center;
+}
+#nav_left .active {
+    display: block;
+}
+#master #wrapper #nav_left ul li a {
+    color: #951b62;
+    display: block;
+    padding: 10px 5px 0px 0px;
+    text-decoration: none;
+    font-size:14pt;
+}
+#master #wrapper #nav_left ul li a:hover, #master #wrapper #nav_left ul li.active a:hover {
+    background-color: transparent;
+    color: #951b62;
+}
+#master #wrapper #nav_left ul li.active ul {
+    position: relative;
+    font-size:10pt!important;
+}
+#master #wrapper #nav_left ul li.active ul li{
+    font-size:10pt!important;
+}
+#master #wrapper #nav_left ul li.active ul li a{
+    font-size:10pt!important;
+}
+#master #wrapper #nav_left ul li.active ul li.active {
+    background-color: transparent;
+    color: #951b62;
+}
+#master #wrapper #nav_left ul li.active ul li.active a {
+    color: #951b62;
+    max-height: 50px;
+    min-height: 25px;
+}
+#nav_left a {
+    display: block;
+    padding: 0 5px 5px 0px;
+}
+#nav_left .active a {
+    background: rgba(0, 0, 0, 0) none repeat scroll 0 0;
+    color: #666;
+}
+#nav_left ul:hover {
+}
+#nav_left ul:hover li {
+    display: block;
+    margin: 0 0 5px;
+}
+#nav_left ul:hover .active {
+    background: rgba(0, 0, 0, 0) url("images/icon-check.html") no-repeat scroll 10px 7px;
+}
+#nav_left ul ul {
+    background: rgba(0, 0, 0, 0) none repeat scroll 0 0 !important;
+    border: medium none !important;
+    border-radius: 0 !important;
+    left: 0;
+    min-height: 30px;
+    min-width: 50px;
+    padding: 5px 0;
+    top: 0;
+}
+#nav_left .right ul {
+    left: auto;
+    right: 0;
+}
+#nav_left .center ul {
+    left: 50%;
+    margin-left: -90px;
+}
+#master #wrapper #nav_left .partner {
+    display: none;
+    font-size: 1.1em;
+    margin-left: 20px;
+    min-height: 40px;
+    padding: 15px 0 0;
+    text-align: center;
+}
+#master #wrapper #content h2, #master #wrapper #content h3 {
+    font-size: 1.3em;
+}
+#master #wrapper #content h2, #master #wrapper #content h3, #master #wrapper #content h4, #master #wrapper #content h5, #master #wrapper #content h6 {
+    color: #e2001a;
+    font-family: OpenSansBold;
+    padding-bottom: 10px;
+}
+#master #wrapper #content .row .span2:last-of-type {
+    float: left;
+    padding-left: 0;
+    padding-right: 0 !important;
+    width:100%;
+}
+#master #wrapper #content .row .span2 {
+    float: left;
+    padding-right: 0;
+    width: 100%;
+}
+#master #footer .row {
+    border-bottom: 1px solid #ffffff;
+    display: inline;
+    max-height: 22px;
+    overflow: visible;
+    padding-bottom: 20px;
+}
+#master #footer ul {
+    float: none;
+    width: 100%;
+}
+#master #footer .row .span2 {
+    padding: 0 !important;
+    text-align: left !important;
+    width: 100%;
+}
+#footer ul:last-of-type li {
+    display: block;
+    font-family: OpenSansBold;
+    font-weight: bold;
+    padding: 0 2% 0 0;
+    width: 98%;
+}
+}
